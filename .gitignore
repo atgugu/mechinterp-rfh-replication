@@ -1,0 +1,18 @@
+# Model weights (too large for git)
+*.safetensors
+*.bin
+*.gguf
+
+# Large numpy arrays
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Large data files (>50MB) — keep CSVs and small JSONLs
+data/3_fine_grain_patching.jsonl

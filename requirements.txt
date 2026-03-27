@@ -1,0 +1,13 @@
+torch>=2.4.0
+transformers>=4.45.0
+transformer-lens>=2.18.0
+numpy>=1.26.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+jaxtyping>=0.3.0
+tqdm>=4.65.0
+datasets>=3.0.0
+huggingface-hub>=0.20.0
+psutil>=5.9.0

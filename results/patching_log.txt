@@ -1,0 +1,171 @@
+Memory guard: 80GB limit (69% of 115GB recommended)
+Max sequence length: 5000 tokens
+[MEM init] MPS: 0.0GB (driver: 0.0GB) | System: 36/137GB (27%)
+============================================================
+Activation Patching — DeepSeek-R1-Distill-Qwen-7B
+Replicating Paper 1, Experiment 3
+============================================================
+Loading model from /opt/ml/models/DeepSeek-R1-Distill-Qwen-7B...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.35it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.32it/s]
+WARNING:root:You are setting n_ctx=4096 which is larger than this model's default context length of 2048. The model was not trained on sequences this long and may produce unreliable results. Ensure you have sufficient memory for this context length.
+WARNING:root:With reduced precision, it is advised to use `from_pretrained_no_processing` instead of `from_pretrained`.
+WARNING:root:You are not using LayerNorm, so the writing weights can't be centered! Skipping
+[MEM after HF load] MPS: 0.0GB (driver: 0.0GB) | System: 47/137GB (35%)
+Loaded pretrained model Qwen/Qwen2.5-7B into HookedTransformer
+[MEM after cleanup] MPS: 15.8GB (driver: 16.2GB) | System: 62/137GB (46%)
+Model: 28 layers, 28 heads
+[MEM model loaded] MPS: 15.8GB (driver: 16.2GB) | System: 53/137GB (40%)
+Loaded 56 valid QA pairs for qwen-7B (from 103 total, 309 all models)
+Limited to 10 pairs
+
+--- Pair 1/10: qwen-7B_1 ---
+  Clean logit diff: 11.539
+  Corrupt logit diff: -8.734
+  Clean tokens: 1698, Corrupt tokens: 1698
+  Reasoning backoff: 6, Answer backoff: None
+Processing region 0: [1537, 1543]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [01:24<07:01, 84.39s/it] 33%|███▎      | 2/6 [02:51<05:44, 86.08s/it] 50%|█████     | 3/6 [04:20<04:22, 87.38s/it] 67%|██████▋   | 4/6 [05:51<02:57, 88.66s/it] 83%|████████▎ | 5/6 [07:20<01:28, 88.78s/it]100%|██████████| 6/6 [08:49<00:00, 88.81s/it]100%|██████████| 6/6 [08:49<00:00, 88.18s/it]
+Processing region 1: [1695, 1697]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [01:33<01:33, 93.88s/it]100%|██████████| 2/2 [03:00<00:00, 89.59s/it]100%|██████████| 2/2 [03:00<00:00, 90.23s/it]
+[MEM pair 0] MPS: 17.5GB (driver: 21.7GB) | System: 56/137GB (42%)
+
+--- Pair 2/10: qwen-7B_2 ---
+  Clean logit diff: 5.883
+  Corrupt logit diff: -11.125
+  Clean tokens: 385, Corrupt tokens: 385
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [342, 347]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:19<01:16, 19.01s/it] 40%|████      | 2/5 [00:38<00:57, 19.01s/it] 60%|██████    | 3/5 [00:57<00:38, 19.29s/it] 80%|████████  | 4/5 [01:16<00:19, 19.23s/it]100%|██████████| 5/5 [01:35<00:00, 19.20s/it]100%|██████████| 5/5 [01:35<00:00, 19.19s/it]
+Processing region 1: [382, 384]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:19<00:19, 19.26s/it]100%|██████████| 2/2 [00:38<00:00, 19.32s/it]100%|██████████| 2/2 [00:38<00:00, 19.31s/it]
+[MEM pair 1] MPS: 16.9GB (driver: 17.4GB) | System: 54/137GB (40%)
+
+--- Pair 3/10: qwen-7B_6 ---
+  Clean logit diff: 3.375
+  Corrupt logit diff: -11.008
+  Clean tokens: 1039, Corrupt tokens: 1039
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [1014, 1019]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:51<03:27, 52.00s/it] 40%|████      | 2/5 [01:43<02:34, 51.52s/it] 60%|██████    | 3/5 [02:33<01:42, 51.01s/it] 80%|████████  | 4/5 [03:25<00:51, 51.31s/it]100%|██████████| 5/5 [04:16<00:00, 51.36s/it]100%|██████████| 5/5 [04:16<00:00, 51.36s/it]
+Processing region 1: [1036, 1038]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:50<00:50, 50.92s/it]100%|██████████| 2/2 [01:42<00:00, 51.55s/it]100%|██████████| 2/2 [01:42<00:00, 51.45s/it]
+[MEM pair 2] MPS: 16.9GB (driver: 19.5GB) | System: 56/137GB (42%)
+
+--- Pair 4/10: qwen-7B_7 ---
+  Clean logit diff: 15.641
+  Corrupt logit diff: -11.117
+  Clean tokens: 971, Corrupt tokens: 971
+  Reasoning backoff: 6, Answer backoff: None
+Processing region 0: [888, 894]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:48<04:00, 48.15s/it] 33%|███▎      | 2/6 [01:37<03:15, 48.76s/it] 50%|█████     | 3/6 [02:26<02:27, 49.01s/it] 67%|██████▋   | 4/6 [03:14<01:37, 48.73s/it] 83%|████████▎ | 5/6 [04:03<00:48, 48.84s/it]100%|██████████| 6/6 [04:52<00:00, 48.79s/it]100%|██████████| 6/6 [04:52<00:00, 48.78s/it]
+Processing region 1: [968, 970]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:47<00:47, 47.76s/it]100%|██████████| 2/2 [01:34<00:00, 47.38s/it]100%|██████████| 2/2 [01:34<00:00, 47.43s/it]
+[MEM pair 3] MPS: 17.1GB (driver: 19.6GB) | System: 54/137GB (41%)
+
+--- Pair 5/10: qwen-7B_9 ---
+  Clean logit diff: 9.484
+  Corrupt logit diff: -6.148
+  Clean tokens: 1192, Corrupt tokens: 1192
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [967, 972]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [01:00<04:02, 60.63s/it] 40%|████      | 2/5 [02:00<03:00, 60.04s/it] 60%|██████    | 3/5 [02:59<01:59, 59.55s/it] 80%|████████  | 4/5 [03:58<00:59, 59.38s/it]100%|██████████| 5/5 [04:58<00:00, 59.55s/it]100%|██████████| 5/5 [04:58<00:00, 59.64s/it]
+Processing region 1: [1189, 1191]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [01:02<01:02, 62.55s/it]100%|██████████| 2/2 [02:07<00:00, 63.93s/it]100%|██████████| 2/2 [02:07<00:00, 63.72s/it]
+[MEM pair 4] MPS: 17.0GB (driver: 20.6GB) | System: 42/137GB (32%)
+
+--- Pair 6/10: qwen-7B_11 ---
+  Clean logit diff: 19.094
+  Corrupt logit diff: -6.102
+  Clean tokens: 356, Corrupt tokens: 356
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [316, 321]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:17<01:09, 17.46s/it] 40%|████      | 2/5 [00:36<00:54, 18.10s/it] 60%|██████    | 3/5 [00:54<00:36, 18.39s/it] 80%|████████  | 4/5 [01:13<00:18, 18.41s/it]100%|██████████| 5/5 [01:30<00:00, 18.19s/it]100%|██████████| 5/5 [01:30<00:00, 18.20s/it]
+Processing region 1: [353, 355]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:17<00:17, 17.28s/it]100%|██████████| 2/2 [00:34<00:00, 17.46s/it]100%|██████████| 2/2 [00:34<00:00, 17.44s/it]
+[MEM pair 5] MPS: 16.7GB (driver: 18.4GB) | System: 41/137GB (31%)
+
+--- Pair 7/10: qwen-7B_13 ---
+  Clean logit diff: 8.070
+  Corrupt logit diff: -10.250
+  Clean tokens: 1186, Corrupt tokens: 1186
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [1103, 1108]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [01:01<04:07, 61.81s/it] 40%|████      | 2/5 [02:02<03:02, 60.96s/it] 60%|██████    | 3/5 [03:02<02:01, 60.73s/it] 80%|████████  | 4/5 [04:03<01:00, 60.61s/it]100%|██████████| 5/5 [05:04<00:00, 60.74s/it]100%|██████████| 5/5 [05:04<00:00, 60.80s/it]
+Processing region 1: [1183, 1185]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:59<00:59, 59.66s/it]100%|██████████| 2/2 [01:58<00:00, 59.31s/it]100%|██████████| 2/2 [01:58<00:00, 59.36s/it]
+[MEM pair 6] MPS: 17.0GB (driver: 19.5GB) | System: 43/137GB (32%)
+
+--- Pair 8/10: qwen-7B_17 ---
+  Clean logit diff: 12.000
+  Corrupt logit diff: -9.562
+  Clean tokens: 1081, Corrupt tokens: 1081
+  Reasoning backoff: 6, Answer backoff: None
+Processing region 0: [975, 981]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:52<04:22, 52.57s/it] 33%|███▎      | 2/6 [01:45<03:30, 52.58s/it] 50%|█████     | 3/6 [02:38<02:38, 52.84s/it] 67%|██████▋   | 4/6 [03:31<01:46, 53.03s/it] 83%|████████▎ | 5/6 [04:25<00:53, 53.39s/it]100%|██████████| 6/6 [05:17<00:00, 52.89s/it]100%|██████████| 6/6 [05:17<00:00, 52.93s/it]
+Processing region 1: [1078, 1080]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:51<00:51, 51.99s/it]100%|██████████| 2/2 [01:44<00:00, 52.23s/it]100%|██████████| 2/2 [01:44<00:00, 52.20s/it]
+[MEM pair 7] MPS: 17.1GB (driver: 19.5GB) | System: 44/137GB (33%)
+
+--- Pair 9/10: qwen-7B_18 ---
+  Clean logit diff: 11.008
+  Corrupt logit diff: -11.609
+  Clean tokens: 578, Corrupt tokens: 578
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [514, 519]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:28<01:54, 28.58s/it] 40%|████      | 2/5 [00:56<01:24, 28.14s/it] 60%|██████    | 3/5 [01:24<00:56, 28.14s/it] 80%|████████  | 4/5 [01:52<00:28, 28.10s/it]100%|██████████| 5/5 [02:21<00:00, 28.39s/it]100%|██████████| 5/5 [02:21<00:00, 28.30s/it]
+Processing region 1: [575, 577]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:28<00:28, 28.90s/it]100%|██████████| 2/2 [00:58<00:00, 29.12s/it]100%|██████████| 2/2 [00:58<00:00, 29.09s/it]
+[MEM pair 8] MPS: 18.0GB (driver: 19.5GB) | System: 43/137GB (32%)
+
+--- Pair 10/10: qwen-7B_23 ---
+  Clean logit diff: 8.688
+  Corrupt logit diff: -12.227
+  Clean tokens: 685, Corrupt tokens: 685
+  Reasoning backoff: 5, Answer backoff: None
+Processing region 0: [627, 632]
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:32<02:08, 32.05s/it] 40%|████      | 2/5 [01:04<01:36, 32.13s/it] 60%|██████    | 3/5 [01:36<01:03, 32.00s/it] 80%|████████  | 4/5 [02:08<00:32, 32.07s/it]100%|██████████| 5/5 [02:41<00:00, 32.31s/it]100%|██████████| 5/5 [02:41<00:00, 32.20s/it]
+Processing region 1: [682, 684]
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:32<00:32, 32.80s/it]100%|██████████| 2/2 [01:05<00:00, 32.62s/it]100%|██████████| 2/2 [01:05<00:00, 32.65s/it]
+[MEM pair 9] MPS: 16.5GB (driver: 18.5GB) | System: 41/137GB (31%)
+
+============================================================
+PATCHING RESULTS SUMMARY (10/10 pairs)
+============================================================
+
+Per-layer mean NLD (patching effect):
+ Layer |   Mean NLD |    N | Bar
+--------------------------------------------------
+  L  0 |     0.0495 |   93 | █
+  L  1 |     0.0494 |   93 | █
+  L  2 |     0.0493 |   93 | █
+  L  3 |     0.0491 |   93 | █
+  L  4 |     0.0480 |   93 | █
+  L  5 |     0.0477 |   93 | █
+  L  6 |     0.0466 |   93 | █
+  L  7 |     0.0464 |   93 | █
+  L  8 |     0.0449 |   93 | █
+  L  9 |     0.0444 |   93 | █
+  L 10 |     0.0442 |   93 | █
+  L 11 |     0.0441 |   93 | █
+  L 12 |     0.0440 |   93 | █
+  L 13 |     0.0416 |   93 | █
+  L 14 |     0.0401 |   93 | █
+  L 15 |     0.0359 |   93 | █
+  L 16 |     0.0282 |   93 | 
+  L 17 |     0.0268 |   93 | 
+  L 18 |     0.0256 |   93 | 
+  L 19 |     0.0344 |   93 | █
+  L 20 |     0.0582 |   93 | █
+  L 21 |     0.0695 |   93 | ██
+  L 22 |     0.0738 |   93 | ██
+  L 23 |     0.0828 |   93 | ██
+  L 24 |     0.0909 |   93 | ██
+  L 25 |     0.0934 |   93 | ██
+  L 26 |     0.0960 |   93 | ██
+  L 27 |     0.1054 |   93 | ███
+
+Clean logit diffs: ['11.54', '5.88', '3.38', '15.64', '9.48']...
+Corrupt logit diffs: ['-8.73', '-11.12', '-11.01', '-11.12', '-6.15']...
+
+Results saved to /opt/ml/paper1_rfh_replication/results/patching_results.json
+[MEM final] MPS: 15.8GB (driver: 17.4GB) | System: 40/137GB (30%)
